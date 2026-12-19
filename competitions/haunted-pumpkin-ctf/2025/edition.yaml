@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: haunted-pumpkin-ctf-2025
+competition_id: haunted-pumpkin-ctf
+year: 2025
+name: HauntedPumpkin 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-10-31'
+  end: '2025-11-01'
+statistics:
+  participant_count: 86
+  challenge_count: null
+references:
+- title: CTFtime event 2918
+  url: https://ctftime.org/event/2918/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HauntedPumpkin/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
