@@ -5,129 +5,129 @@
         {
           "divisions": [],
           "name": "HauntedPumpkin 2025",
-          "path": "competitions/hauntedpumpkin/2025",
+          "path": "competitions/haunted-pumpkin-ctf/2025",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "hauntedpumpkin-2025-main-uncategorized-001",
+                  "id": "haunted-pumpkin-ctf-2025-main-uncategorized-001",
                   "name": "Ghost_In_The_Inbox",
-                  "path": "competitions/hauntedpumpkin/2025/rounds/main/uncategorized/001-ghost-in-the-inbox",
+                  "path": "competitions/haunted-pumpkin-ctf/2025/rounds/main/uncategorized/001-ghost-in-the-inbox",
                   "slug": "001-ghost-in-the-inbox"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hauntedpumpkin-2025-main-uncategorized-002",
+                  "id": "haunted-pumpkin-ctf-2025-main-uncategorized-002",
                   "name": "Ghost_Ship",
-                  "path": "competitions/hauntedpumpkin/2025/rounds/main/uncategorized/002-ghost-ship",
+                  "path": "competitions/haunted-pumpkin-ctf/2025/rounds/main/uncategorized/002-ghost-ship",
                   "slug": "002-ghost-ship"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hauntedpumpkin-2025-main-uncategorized-003",
+                  "id": "haunted-pumpkin-ctf-2025-main-uncategorized-003",
                   "name": "Horror_Clowns",
-                  "path": "competitions/hauntedpumpkin/2025/rounds/main/uncategorized/003-horror-clowns",
+                  "path": "competitions/haunted-pumpkin-ctf/2025/rounds/main/uncategorized/003-horror-clowns",
                   "slug": "003-horror-clowns"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hauntedpumpkin-2025-main-uncategorized-004",
+                  "id": "haunted-pumpkin-ctf-2025-main-uncategorized-004",
                   "name": "I_Like_Trains",
-                  "path": "competitions/hauntedpumpkin/2025/rounds/main/uncategorized/004-i-like-trains",
+                  "path": "competitions/haunted-pumpkin-ctf/2025/rounds/main/uncategorized/004-i-like-trains",
                   "slug": "004-i-like-trains"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hauntedpumpkin-2025-main-uncategorized-005",
+                  "id": "haunted-pumpkin-ctf-2025-main-uncategorized-005",
                   "name": "My_Identity",
-                  "path": "competitions/hauntedpumpkin/2025/rounds/main/uncategorized/005-my-identity",
+                  "path": "competitions/haunted-pumpkin-ctf/2025/rounds/main/uncategorized/005-my-identity",
                   "slug": "005-my-identity"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hauntedpumpkin-2025-main-uncategorized-006",
+                  "id": "haunted-pumpkin-ctf-2025-main-uncategorized-006",
                   "name": "OHs_Secret_Place",
-                  "path": "competitions/hauntedpumpkin/2025/rounds/main/uncategorized/006-ohs-secret-place",
+                  "path": "competitions/haunted-pumpkin-ctf/2025/rounds/main/uncategorized/006-ohs-secret-place",
                   "slug": "006-ohs-secret-place"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hauntedpumpkin-2025-main-uncategorized-007",
+                  "id": "haunted-pumpkin-ctf-2025-main-uncategorized-007",
                   "name": "Peekaboo",
-                  "path": "competitions/hauntedpumpkin/2025/rounds/main/uncategorized/007-peekaboo",
+                  "path": "competitions/haunted-pumpkin-ctf/2025/rounds/main/uncategorized/007-peekaboo",
                   "slug": "007-peekaboo"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hauntedpumpkin-2025-main-uncategorized-008",
+                  "id": "haunted-pumpkin-ctf-2025-main-uncategorized-008",
                   "name": "The_Distress_Call",
-                  "path": "competitions/hauntedpumpkin/2025/rounds/main/uncategorized/008-the-distress-call",
+                  "path": "competitions/haunted-pumpkin-ctf/2025/rounds/main/uncategorized/008-the-distress-call",
                   "slug": "008-the-distress-call"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hauntedpumpkin-2025-main-uncategorized-009",
+                  "id": "haunted-pumpkin-ctf-2025-main-uncategorized-009",
                   "name": "The_Halloween_Party",
-                  "path": "competitions/hauntedpumpkin/2025/rounds/main/uncategorized/009-the-halloween-party",
+                  "path": "competitions/haunted-pumpkin-ctf/2025/rounds/main/uncategorized/009-the-halloween-party",
                   "slug": "009-the-halloween-party"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hauntedpumpkin-2025-main-uncategorized-010",
+                  "id": "haunted-pumpkin-ctf-2025-main-uncategorized-010",
                   "name": "The_Misunderstanding",
-                  "path": "competitions/hauntedpumpkin/2025/rounds/main/uncategorized/010-the-misunderstanding",
+                  "path": "competitions/haunted-pumpkin-ctf/2025/rounds/main/uncategorized/010-the-misunderstanding",
                   "slug": "010-the-misunderstanding"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hauntedpumpkin-2025-main-uncategorized-011",
+                  "id": "haunted-pumpkin-ctf-2025-main-uncategorized-011",
                   "name": "Three_Word_Nightmare",
-                  "path": "competitions/hauntedpumpkin/2025/rounds/main/uncategorized/011-three-word-nightmare",
+                  "path": "competitions/haunted-pumpkin-ctf/2025/rounds/main/uncategorized/011-three-word-nightmare",
                   "slug": "011-three-word-nightmare"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/hauntedpumpkin/2025/rounds/main"
+              "path": "competitions/haunted-pumpkin-ctf/2025/rounds/main"
             }
           ],
           "year": 2025
         }
       ],
-      "id": "hauntedpumpkin",
+      "id": "haunted-pumpkin-ctf",
       "name": "HauntedPumpkin",
-      "path": "competitions/hauntedpumpkin"
+      "path": "competitions/haunted-pumpkin-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "insomnihack 2019",
-          "path": "competitions/insomnihack/2019",
+          "path": "competitions/insomnihack-ctf/2019",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "insomnihack-2019-qualification-uncategorized-001",
+                  "id": "insomnihack-ctf-2019-qualification-uncategorized-001",
                   "name": "nyanc",
-                  "path": "competitions/insomnihack/2019/rounds/qualification/uncategorized/001-nyanc",
+                  "path": "competitions/insomnihack-ctf/2019/rounds/qualification/uncategorized/001-nyanc",
                   "slug": "001-nyanc"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "insomnihack-2019-qualification-uncategorized-002",
+                  "id": "insomnihack-ctf-2019-qualification-uncategorized-002",
                   "name": "onewrite",
-                  "path": "competitions/insomnihack/2019/rounds/qualification/uncategorized/002-onewrite",
+                  "path": "competitions/insomnihack-ctf/2019/rounds/qualification/uncategorized/002-onewrite",
                   "slug": "002-onewrite"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/insomnihack/2019/rounds/qualification"
+              "path": "competitions/insomnihack-ctf/2019/rounds/qualification"
             }
           ],
           "year": 2019
@@ -135,57 +135,57 @@
         {
           "divisions": [],
           "name": "insomnihack 2022",
-          "path": "competitions/insomnihack/2022",
+          "path": "competitions/insomnihack-ctf/2022",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "insomnihack-2022-qualification-crypto-001",
+                  "id": "insomnihack-ctf-2022-qualification-crypto-001",
                   "name": "nobus",
-                  "path": "competitions/insomnihack/2022/rounds/qualification/crypto/001-nobus",
+                  "path": "competitions/insomnihack-ctf/2022/rounds/qualification/crypto/001-nobus",
                   "slug": "001-nobus"
                 },
                 {
                   "category": "pwn",
-                  "id": "insomnihack-2022-qualification-pwn-001",
+                  "id": "insomnihack-ctf-2022-qualification-pwn-001",
                   "name": "RetroPwn",
-                  "path": "competitions/insomnihack/2022/rounds/qualification/pwn/001-retropwn",
+                  "path": "competitions/insomnihack-ctf/2022/rounds/qualification/pwn/001-retropwn",
                   "slug": "001-retropwn"
                 },
                 {
                   "category": "pwn",
-                  "id": "insomnihack-2022-qualification-pwn-002",
+                  "id": "insomnihack-ctf-2022-qualification-pwn-002",
                   "name": "onetestament",
-                  "path": "competitions/insomnihack/2022/rounds/qualification/pwn/002-onetestament",
+                  "path": "competitions/insomnihack-ctf/2022/rounds/qualification/pwn/002-onetestament",
                   "slug": "002-onetestament"
                 },
                 {
                   "category": "rev",
-                  "id": "insomnihack-2022-qualification-rev-001",
+                  "id": "insomnihack-ctf-2022-qualification-rev-001",
                   "name": "Corona_Virus",
-                  "path": "competitions/insomnihack/2022/rounds/qualification/rev/001-corona-virus",
+                  "path": "competitions/insomnihack-ctf/2022/rounds/qualification/rev/001-corona-virus",
                   "slug": "001-corona-virus"
                 },
                 {
                   "category": "rev",
-                  "id": "insomnihack-2022-qualification-rev-002",
+                  "id": "insomnihack-ctf-2022-qualification-rev-002",
                   "name": "Herald",
-                  "path": "competitions/insomnihack/2022/rounds/qualification/rev/002-herald",
+                  "path": "competitions/insomnihack-ctf/2022/rounds/qualification/rev/002-herald",
                   "slug": "002-herald"
                 },
                 {
                   "category": "web",
-                  "id": "insomnihack-2022-qualification-web-001",
+                  "id": "insomnihack-ctf-2022-qualification-web-001",
                   "name": "Vault",
-                  "path": "competitions/insomnihack/2022/rounds/qualification/web/001-vault",
+                  "path": "competitions/insomnihack-ctf/2022/rounds/qualification/web/001-vault",
                   "slug": "001-vault"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/insomnihack/2022/rounds/qualification"
+              "path": "competitions/insomnihack-ctf/2022/rounds/qualification"
             }
           ],
           "year": 2022
@@ -193,92 +193,92 @@
         {
           "divisions": [],
           "name": "insomnihack 2023",
-          "path": "competitions/insomnihack/2023",
+          "path": "competitions/insomnihack-ctf/2023",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "insomnihack-2023-qualification-crypto-001",
+                  "id": "insomnihack-ctf-2023-qualification-crypto-001",
                   "name": "Acceleration",
-                  "path": "competitions/insomnihack/2023/rounds/qualification/crypto/001-acceleration",
+                  "path": "competitions/insomnihack-ctf/2023/rounds/qualification/crypto/001-acceleration",
                   "slug": "001-acceleration"
                 },
                 {
                   "category": "crypto",
-                  "id": "insomnihack-2023-qualification-crypto-002",
+                  "id": "insomnihack-ctf-2023-qualification-crypto-002",
                   "name": "GCM",
-                  "path": "competitions/insomnihack/2023/rounds/qualification/crypto/002-gcm",
+                  "path": "competitions/insomnihack-ctf/2023/rounds/qualification/crypto/002-gcm",
                   "slug": "002-gcm"
                 },
                 {
                   "category": "hardware",
-                  "id": "insomnihack-2023-qualification-hardware-001",
+                  "id": "insomnihack-ctf-2023-qualification-hardware-001",
                   "name": "ESPMyAdmin",
-                  "path": "competitions/insomnihack/2023/rounds/qualification/hardware/001-espmyadmin",
+                  "path": "competitions/insomnihack-ctf/2023/rounds/qualification/hardware/001-espmyadmin",
                   "slug": "001-espmyadmin"
                 },
                 {
                   "category": "pwn",
-                  "id": "insomnihack-2023-qualification-pwn-001",
+                  "id": "insomnihack-ctf-2023-qualification-pwn-001",
                   "name": "InsoSystems",
-                  "path": "competitions/insomnihack/2023/rounds/qualification/pwn/001-insosystems",
+                  "path": "competitions/insomnihack-ctf/2023/rounds/qualification/pwn/001-insosystems",
                   "slug": "001-insosystems"
                 },
                 {
                   "category": "pwn",
-                  "id": "insomnihack-2023-qualification-pwn-002",
+                  "id": "insomnihack-ctf-2023-qualification-pwn-002",
                   "name": "Sh3lltris",
-                  "path": "competitions/insomnihack/2023/rounds/qualification/pwn/002-sh3lltris",
+                  "path": "competitions/insomnihack-ctf/2023/rounds/qualification/pwn/002-sh3lltris",
                   "slug": "002-sh3lltris"
                 },
                 {
                   "category": "rev",
-                  "id": "insomnihack-2023-qualification-rev-001",
+                  "id": "insomnihack-ctf-2023-qualification-rev-001",
                   "name": "InsoBug",
-                  "path": "competitions/insomnihack/2023/rounds/qualification/rev/001-insobug",
+                  "path": "competitions/insomnihack-ctf/2023/rounds/qualification/rev/001-insobug",
                   "slug": "001-insobug"
                 },
                 {
                   "category": "rev",
-                  "id": "insomnihack-2023-qualification-rev-002",
+                  "id": "insomnihack-ctf-2023-qualification-rev-002",
                   "name": "License",
-                  "path": "competitions/insomnihack/2023/rounds/qualification/rev/002-license",
+                  "path": "competitions/insomnihack-ctf/2023/rounds/qualification/rev/002-license",
                   "slug": "002-license"
                 },
                 {
                   "category": "rev",
-                  "id": "insomnihack-2023-qualification-rev-003",
+                  "id": "insomnihack-ctf-2023-qualification-rev-003",
                   "name": "rev1",
-                  "path": "competitions/insomnihack/2023/rounds/qualification/rev/003-rev1",
+                  "path": "competitions/insomnihack-ctf/2023/rounds/qualification/rev/003-rev1",
                   "slug": "003-rev1"
                 },
                 {
                   "category": "web",
-                  "id": "insomnihack-2023-qualification-web-001",
+                  "id": "insomnihack-ctf-2023-qualification-web-001",
                   "name": "LsaSecrets",
-                  "path": "competitions/insomnihack/2023/rounds/qualification/web/001-lsasecrets",
+                  "path": "competitions/insomnihack-ctf/2023/rounds/qualification/web/001-lsasecrets",
                   "slug": "001-lsasecrets"
                 },
                 {
                   "category": "web",
-                  "id": "insomnihack-2023-qualification-web-002",
+                  "id": "insomnihack-ctf-2023-qualification-web-002",
                   "name": "Sh3lltris",
-                  "path": "competitions/insomnihack/2023/rounds/qualification/web/002-sh3lltris",
+                  "path": "competitions/insomnihack-ctf/2023/rounds/qualification/web/002-sh3lltris",
                   "slug": "002-sh3lltris"
                 },
                 {
                   "category": "web",
-                  "id": "insomnihack-2023-qualification-web-003",
+                  "id": "insomnihack-ctf-2023-qualification-web-003",
                   "name": "webpix",
-                  "path": "competitions/insomnihack/2023/rounds/qualification/web/003-webpix",
+                  "path": "competitions/insomnihack-ctf/2023/rounds/qualification/web/003-webpix",
                   "slug": "003-webpix"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/insomnihack/2023/rounds/qualification"
+              "path": "competitions/insomnihack-ctf/2023/rounds/qualification"
             }
           ],
           "year": 2023
@@ -286,107 +286,107 @@
         {
           "divisions": [],
           "name": "insomnihack 2024",
-          "path": "competitions/insomnihack/2024",
+          "path": "competitions/insomnihack-ctf/2024",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "blockchain",
-                  "id": "insomnihack-2024-qualification-blockchain-001",
+                  "id": "insomnihack-ctf-2024-qualification-blockchain-001",
                   "name": "UnnamedWeb3",
-                  "path": "competitions/insomnihack/2024/rounds/qualification/blockchain/001-unnamedweb3",
+                  "path": "competitions/insomnihack-ctf/2024/rounds/qualification/blockchain/001-unnamedweb3",
                   "slug": "001-unnamedweb3"
                 },
                 {
                   "category": "crypto",
-                  "id": "insomnihack-2024-qualification-crypto-001",
+                  "id": "insomnihack-ctf-2024-qualification-crypto-001",
                   "name": "To_the_moon_maths",
-                  "path": "competitions/insomnihack/2024/rounds/qualification/crypto/001-to-the-moon-maths",
+                  "path": "competitions/insomnihack-ctf/2024/rounds/qualification/crypto/001-to-the-moon-maths",
                   "slug": "001-to-the-moon-maths"
                 },
                 {
                   "category": "misc",
-                  "id": "insomnihack-2024-qualification-misc-001",
+                  "id": "insomnihack-ctf-2024-qualification-misc-001",
                   "name": "Cache_Cache",
-                  "path": "competitions/insomnihack/2024/rounds/qualification/misc/001-cache-cache",
+                  "path": "competitions/insomnihack-ctf/2024/rounds/qualification/misc/001-cache-cache",
                   "slug": "001-cache-cache"
                 },
                 {
                   "category": "misc",
-                  "id": "insomnihack-2024-qualification-misc-002",
+                  "id": "insomnihack-ctf-2024-qualification-misc-002",
                   "name": "PPP",
-                  "path": "competitions/insomnihack/2024/rounds/qualification/misc/002-ppp",
+                  "path": "competitions/insomnihack-ctf/2024/rounds/qualification/misc/002-ppp",
                   "slug": "002-ppp"
                 },
                 {
                   "category": "misc",
-                  "id": "insomnihack-2024-qualification-misc-003",
+                  "id": "insomnihack-ctf-2024-qualification-misc-003",
                   "name": "Terminal_Pursuit",
-                  "path": "competitions/insomnihack/2024/rounds/qualification/misc/003-terminal-pursuit",
+                  "path": "competitions/insomnihack-ctf/2024/rounds/qualification/misc/003-terminal-pursuit",
                   "slug": "003-terminal-pursuit"
                 },
                 {
                   "category": "mobile",
-                  "id": "insomnihack-2024-qualification-mobile-001",
+                  "id": "insomnihack-ctf-2024-qualification-mobile-001",
                   "name": "CryptoNotes",
-                  "path": "competitions/insomnihack/2024/rounds/qualification/mobile/001-cryptonotes",
+                  "path": "competitions/insomnihack-ctf/2024/rounds/qualification/mobile/001-cryptonotes",
                   "slug": "001-cryptonotes"
                 },
                 {
                   "category": "pwn",
-                  "id": "insomnihack-2024-qualification-pwn-001",
+                  "id": "insomnihack-ctf-2024-qualification-pwn-001",
                   "name": "Tinderbox",
-                  "path": "competitions/insomnihack/2024/rounds/qualification/pwn/001-tinderbox",
+                  "path": "competitions/insomnihack-ctf/2024/rounds/qualification/pwn/001-tinderbox",
                   "slug": "001-tinderbox"
                 },
                 {
                   "category": "pwn",
-                  "id": "insomnihack-2024-qualification-pwn-002",
+                  "id": "insomnihack-ctf-2024-qualification-pwn-002",
                   "name": "Vaulty",
-                  "path": "competitions/insomnihack/2024/rounds/qualification/pwn/002-vaulty",
+                  "path": "competitions/insomnihack-ctf/2024/rounds/qualification/pwn/002-vaulty",
                   "slug": "002-vaulty"
                 },
                 {
                   "category": "rev",
-                  "id": "insomnihack-2024-qualification-rev-001",
+                  "id": "insomnihack-ctf-2024-qualification-rev-001",
                   "name": "SafeUpdate",
-                  "path": "competitions/insomnihack/2024/rounds/qualification/rev/001-safeupdate",
+                  "path": "competitions/insomnihack-ctf/2024/rounds/qualification/rev/001-safeupdate",
                   "slug": "001-safeupdate"
                 },
                 {
                   "category": "rev",
-                  "id": "insomnihack-2024-qualification-rev-002",
+                  "id": "insomnihack-ctf-2024-qualification-rev-002",
                   "name": "TrompeLoeil",
-                  "path": "competitions/insomnihack/2024/rounds/qualification/rev/002-trompeloeil",
+                  "path": "competitions/insomnihack-ctf/2024/rounds/qualification/rev/002-trompeloeil",
                   "slug": "002-trompeloeil"
                 },
                 {
                   "category": "rev",
-                  "id": "insomnihack-2024-qualification-rev-003",
+                  "id": "insomnihack-ctf-2024-qualification-rev-003",
                   "name": "Unstringify",
-                  "path": "competitions/insomnihack/2024/rounds/qualification/rev/003-unstringify",
+                  "path": "competitions/insomnihack-ctf/2024/rounds/qualification/rev/003-unstringify",
                   "slug": "003-unstringify"
                 },
                 {
                   "category": "web",
-                  "id": "insomnihack-2024-qualification-web-001",
+                  "id": "insomnihack-ctf-2024-qualification-web-001",
                   "name": "InsoBank",
-                  "path": "competitions/insomnihack/2024/rounds/qualification/web/001-insobank",
+                  "path": "competitions/insomnihack-ctf/2024/rounds/qualification/web/001-insobank",
                   "slug": "001-insobank"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/insomnihack/2024/rounds/qualification"
+              "path": "competitions/insomnihack-ctf/2024/rounds/qualification"
             }
           ],
           "year": 2024
         }
       ],
-      "id": "insomnihack",
+      "id": "insomnihack-ctf",
       "name": "insomnihack",
-      "path": "competitions/insomnihack"
+      "path": "competitions/insomnihack-ctf"
     },
     {
       "editions": [
