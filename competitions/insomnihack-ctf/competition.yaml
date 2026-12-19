@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: insomnihack-ctf
+name: insomnihack
+country: CH
+organizer:
+  name: Insomni'hack Team
+  website: null
+website: https://teaser.insomnihack.ch/
+description: insomnihack is a capture-the-flag competition organised by Insomni'hack Team. The archive contains 4 edition(s), from 2019 to 2024.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/56/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 686
+  url: https://ctftime.org/event/686/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1505
+  url: https://ctftime.org/event/1505/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1831
+  url: https://ctftime.org/event/1831/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2139
+  url: https://ctftime.org/event/2139/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/insomnihack
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
