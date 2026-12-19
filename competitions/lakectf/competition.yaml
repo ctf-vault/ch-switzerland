@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: lakectf
+name: LakeCTF
+country: CH
+organizer:
+  name: polygl0ts
+  website: https://epfl.ch/
+website: https://lakectf.epfl.ch/
+description: LakeCTF is a capture-the-flag competition organised by polygl0ts. The archive contains 5 edition(s), from 2022 to 2026.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/818/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1728
+  url: https://ctftime.org/event/1728/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2069
+  url: https://ctftime.org/event/2069/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2502
+  url: https://ctftime.org/event/2502/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2944
+  url: https://ctftime.org/event/2944/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3474
+  url: https://ctftime.org/event/3474/
+  type: third_party_archive
+  accessed: '2026-12-09'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LakeCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
